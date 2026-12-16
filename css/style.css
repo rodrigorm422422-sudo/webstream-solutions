@@ -1,0 +1,62 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f5;
+    color: #222;
+}
+
+header {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+main {
+    padding: 40px 15px;
+}
+
+.tarjeta {
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px #00000018;
+}
+
+button {
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 7px;
+    background-color: #2878d0;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #185da8;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 18px;
+    text-align: center;
+    background-color: #263b5e;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 25px 10px;
+    }
+
+    .tarjeta {
+        padding: 18px;
+    }
+}
